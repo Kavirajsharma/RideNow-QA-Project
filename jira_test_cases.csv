@@ -1,0 +1,10 @@
+Summary,Issue Type,Description,Priority,Test Steps,Expected Result
+Login functionality - valid user,Test,Verify that a valid user can successfully log in.,High,"1. Open login page
+2. Enter valid credentials
+3. Click login",User should be redirected to dashboard
+Login functionality - invalid password,Test,Verify login fails with incorrect password.,Medium,"1. Open login page
+2. Enter valid username and invalid password
+3. Click login",Error message should be displayed
+User registration - mandatory fields,Test,Check behavior when mandatory fields are blank.,High,"1. Open registration page
+2. Leave fields blank
+3. Submit",Validation warnings should appear
